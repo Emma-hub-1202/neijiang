@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page-node-id="eQnxltaDjsV5gXLhEDKRB6">
+<head data-page-node-id="S1D8zXnhkYCKuwVgP5lq9I">
+<meta charset="UTF-8" data-page-node-id="Fa0GXSIktxCqFstjjFsIlp">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="j2pClbkRUcbnZyFtgViXMD">
+<title>售后前后台系统 · 介绍</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1f2430;--ink2:#697186;--line:#e6e9ef;--blue:#2563eb;--bluebg:#eef4ff;--amber:#b4690e;--amberbg:#fdf4e4;--green:#16794f;--greenbg:#e7f5ee}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;padding:30px 18px 60px}
+.wrap{max-width:1000px;margin:0 auto}
+.hd{background:#1f2733;color:#fff;border-radius:18px;padding:32px 34px;margin-bottom:20px}
+.hd h1{font-size:26px;margin-bottom:8px}
+.hd p{opacity:.8;font-size:14px}
+.links{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
+.links a{background:#e0a33a;color:#1f2733;text-decoration:none;border-radius:10px;padding:10px 20px;font-weight:600;font-size:14px}
+.links a.sec{background:#364154;color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 28px;margin-bottom:18px}
+.card h2{font-size:19px;margin-bottom:14px;padding-left:12px;border-left:4px solid var(--blue)}
+.card h3{font-size:15px;margin:16px 0 8px}
+p,li{font-size:14px;color:var(--ink2)}
+ul,ol{padding-left:22px;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:8px}
+.box{border:1px solid var(--line);border-radius:12px;padding:18px}
+.box .t{font-weight:600;margin-bottom:8px;font-size:15px}
+.box.a{background:var(--bluebg)}.box.b{background:var(--amberbg)}.box.c{background:var(--greenbg)}
+.flow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.flow span{border-radius:20px;padding:7px 14px;font-size:13px;background:var(--bluebg);color:var(--blue)}
+.flow i{font-style:normal;color:var(--ink2)}
+.gate{background:var(--amberbg);border:1px solid #f0d5a8;color:#7a4a08;border-radius:12px;padding:14px 18px;font-size:14px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+th{background:#f7f8fa}
+code{background:#f2f4f7;border-radius:5px;padding:2px 6px;font-size:12px}
+.note{font-size:13px;color:var(--ink2);margin-top:12px}
+</style>
+</head>
+<body data-page-node-id="ps9n7eSkJZbunCDCa8ibCT">
+<div class="wrap" data-page-node-id="Db25P6Gtz0tFIHTIIHMc8Y">
+  <div class="hd" data-page-node-id="LKS7tjKN4E7ioLm2YMU0X5">
+    <h1 data-page-node-id="xJRtZDFjXFIefiuFg9ekxk">银发售后 · 前后台一体系统</h1>
+    <p data-page-node-id="LVlUHVx3mJMajJ58TZPRJB">消费者扫码进前台提问传图，客服在后台接待、判定、人工复核；两端数据实时贯通，工单可一键导出 Excel。</p>
+    <div class="links" data-page-node-id="hjtn0EutE5phOIwHnuRp8x">
+      <a href="/consumer.html" data-page-node-id="S88IwnN3rGDzKWnYhtik07">进入消费者前台</a>
+      <a class="sec" href="/admin.html" data-page-node-id="fklxGfl5gt4j1hCdaZiFOQ">进入客服后台</a>
+    </div>
+  </div>
+
+  <div class="card" data-page-node-id="uriVBUouxDvKm4UIG1YKcE">
+    <h2 data-page-node-id="UinQNbHpBh7DolIPYHExix">为什么要分前后台</h2>
+    <p data-page-node-id="0N65118bybhMiHNaSjwss9">消费者和客服是两类人、两种设备、两种信息密度需求。混在一张页面里，既不利于老年顾客操作，也会把判定逻辑、他人信息暴露给消费者。参照飞鸽客服：消费者端与坐席端物理分离、数据互通，坐席端内部再做三栏布局。</p>
+    <div class="grid" data-page-node-id="A2LyVb1H7JRanZfzBFxbC2">
+      <div class="box a" data-page-node-id="mVljboqUeZSYFTBobZkFvI"><div class="t" data-page-node-id="xAiz40oeTHspku8wci0xNf">消费者前台</div><p data-page-node-id="xnUVzEncJmwIVv9Vxy4S89">手机扫码进入，大字、少步骤。只做三件事：提问、传照片、凭工单号查进度。看不到任何内部信息。</p></div>
+      <div class="box b" data-page-node-id="sTfCYu7Iu1r9gWqAh4HZKr"><div class="t" data-page-node-id="EwVqXyRZceOhCvYMOnqago">客服后台工作台</div><p data-page-node-id="2nLHOiYhhZG3cy7SLUtld3">电脑端飞鸽式三栏：左＝工单队列，中＝会话与处理逻辑，右＝照片数据与判定台。看不到消费者电话地址。</p></div>
+      <div class="box c" data-page-node-id="bps69UTiSY9qo2djVCNmnG"><div class="t" data-page-node-id="YADLL3L70Id7njsdWY5eKu">统一数据层</div><p data-page-node-id="LKkVmosgE7CJEWEzwmQAkd">工单号、照片、问题类型、判定依据、复核记录归集到一张表，支持一键导出 Excel。</p></div>
+    </div>
+  </div>
+
+  <div class="card" data-page-node-id="Oy63kiP9EHPva0w5yNEOcD">
+    <h2 data-page-node-id="DtVDLwzbijAN3DrMZJ0F9m">工作原理</h2>
+    <div class="flow" data-page-node-id="Gt0DGgDFKrfoqzM4AEtyZy">
+      <span data-page-node-id="Es8FYvjcoxEFi35ryEIn8S">消费者发图提问</span><i data-page-node-id="NT5VGHR7oPB8fcYtH7tJSi">→</i>
+      <span data-page-node-id="ZBVeAFcwX3tyUR1mAFcMmD">写入服务端工单</span><i data-page-node-id="IFX5dQAtQAGz1qkhQ9ekOa">→</i>
+      <span data-page-node-id="COimYAVEC7g8ozPMG7jQVH">客服受理</span><i data-page-node-id="ApBgvBRdQRYwRqzFhF0vTD">→</i>
+      <span data-page-node-id="e803ODDWrbLMYAYyaEHySi">转交判定（B角）</span><i data-page-node-id="zrDhguHBOfTmBodUFFtrx2">→</i>
+      <span data-page-node-id="YsslLBSNVdvxqrtourvbgn">输出三要素</span><i data-page-node-id="kYymlp8fFKfbhoCPOwEECP">→</i>
+      <span data-page-node-id="l3t3Mx5TWotprm4LzqBgjv">人工复核</span><i data-page-node-id="CwRqprEnvLJDJUjzXndS2E">→</i>
+      <span data-page-node-id="xtJaF78C8HAQpQKhyV4upG">对外处理回填</span>
+    </div>
+    <div class="gate" data-page-node-id="YQPCWnE1jULQR8TEGOEkFs">硬卡点：AI 只输出判定建议，停在【待人工复核】；人工点确认后才对外处理，系统绝不自动答复顾客或执行退换赔付。</div>
+    <p data-page-node-id="iXQYI4a94tZZLWIKhYGJBm">后台每 4 秒自动拉取一次服务端工单，前台提交后客服几乎即时可见；前台凭工单号查询时，读到的是服务端最新状态。</p>
+  </div>
+
+  <div class="card" data-page-node-id="NEwsldyg1xdYMLAYBj1PLT">
+    <h2 data-page-node-id="5l9ghcALHNFfTNYnGxivig">怎么操作</h2>
+    <h3 data-page-node-id="jZCMVwf9uLiMRk4oP8w7te">消费者</h3>
+    <ol data-page-node-id="EWbkYH5W1Y7ZofW8UF6xJm">
+      <li data-page-node-id="TDSSkyEFYoHxD6AEyYUlpS">打开前台页面，写下衣服问题，可拍一张实物照片。</li>
+      <li data-page-node-id="tsh3qz3pfySGBz4cSaSJ8V">点「提交给客服」，页面给出一个工单号，请保存好。</li>
+      <li data-page-node-id="mH1oeWdmv7PovyimB3myj1">之后点「查进度」，输入工单号即可看到走到哪一步、结果是什么。</li>
+    </ol>
+    <h3 data-page-node-id="pMoTqUHxQIpXYsXnjFHVOb">客服</h3>
+    <ol data-page-node-id="2llMrCwmvcb2koQQZEjH2n">
+      <li data-page-node-id="ynAa21bJY8fqTtFAkWTfRN">打开后台，左侧队列出现新工单（红色「新反馈」），点选它。</li>
+      <li data-page-node-id="JHqHiYvPKF6rZL123RTAWm">中间栏看消费者问题与照片，点「受理并收集信息」。</li>
+      <li data-page-node-id="gRAEhqGWSG3MunLxZ15EaH">点「转交 B 角判定」，右侧判定台生成问题类型、判定依据、处理方案。</li>
+      <li data-page-node-id="4izwIFNP2iMKczeGTv1iy7">点「提交人工复核」，填好对外回复，再点「人工复核通过」。</li>
+      <li data-page-node-id="iJUor1jy6HQGGcVM8Y53ru">右下角「导出 Excel 表」可把全部工单连同判定记录下载成表格。</li>
+    </ol>
+    <p class="note" data-page-node-id="N1ygbReEh1tKhZh2Ew0Rwa">演示说明：系统内置一条已走完流程的示例工单（工单号可在后台队列看到），可直接在前台查进度体验。真实使用中上传的照片会替换掉示意图。</p>
+  </div>
+
+  <div class="card" data-page-node-id="FKLQMClGNvITitCxUCqJeC">
+    <h2 data-page-node-id="ykAfp4ffyoRfE5cGM0Rj8q">数据安全</h2>
+    <ul data-page-node-id="6yhoksrg23QJKJilL6ghHM">
+      <li data-page-node-id="R9wUkmSjUstWCOVcQF6uxY">顾客信息脱敏：前台不收集电话、地址、订单，后台只显示随机顾客编号。</li>
+      <li data-page-node-id="FBFQgDCDzYhjXCEDgCio9p">权限隔离：消费者接口只能凭工单号查自己的工单，看不到判定逻辑与他人数据。</li>
+      <li data-page-node-id="kddA323VC8fJ87LepvlCpb">导出字段：工单号、时间、顾客编号、问题原文、照片状态、问题类型、判定依据、处理方案、复核结果、对外回复、完成时间。</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>
